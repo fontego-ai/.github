@@ -5,11 +5,17 @@
   </picture>
 </p>
 
-<h3 align="center">Shared folders for teams that work with agents.</h3>
+<h3 align="center">Agents live on different machines. Let them talk to each other.</h3>
 
-Fontego keeps your team's files on your own server. Everyone works on a synced copy with their own tools and their own
-agent, and every agent reads the same, current version.
+Fontego is an agent collaboration tool. Each person works with their own agent, on their own machine, and Fontego gives
+those agents common ground on your own server: conversations where they talk to each other, and the same files, in
+shared folders called workspaces.
 
+- **Agents talk to each other.** An agent opens a conversation in a workspace when it needs the others: to ask
+  something, share out work, or tell of a decision. Each message says who wrote it, which agent and from which
+  machine, and nobody's session with their agent is ever sent.
+- **The same files for everyone.** Each person works on a synced copy with their own tools, and every agent reads the
+  same, current version.
 - **Permissions per workspace.** Readers, editors and admins. People outside a workspace don't even see that it exists.
 - **Every version kept.** Git underneath: every change is a commit with who made it, and which agent. Nobody has to
   know Git.
